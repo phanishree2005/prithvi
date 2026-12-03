@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.next/
+dist/
+build/
+*.log
+.DS_Store
+mlruns/
+mlflow.db

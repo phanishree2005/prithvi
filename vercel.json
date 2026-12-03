@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "buildCommand": "cd apps/frontend && npm run build",
+  "outputDirectory": "apps/frontend/.next",
+  "regions": ["bom1"],
+  "env": {
+    "NEXT_PUBLIC_API_URL": "https://prithvi-api.onrender.com/api/v1"
+  }
+}
